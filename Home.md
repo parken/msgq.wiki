@@ -6,4 +6,8 @@ MSGQue is complete and fully featured SMS Server for use by websites & web serve
 * [View some screenshots](#)e web UI
 * [FAQs](#)
 
-* https://github.com/MSGQue/awesome-msgque
+
+
+Other Links:
+
+https://github.com/parken/awesome-msgque
