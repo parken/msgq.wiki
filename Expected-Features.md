@@ -1,5 +1,5 @@
 
-Website: https://playsms.org -> http://msgque.com
+Website: http://msgque.com
 
 Community Support: https://stackoverflow.com/search?q=msgque
 
