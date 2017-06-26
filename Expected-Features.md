@@ -1,6 +1,8 @@
 
 Website: https://playsms.org -> http://msgque.com
+
 Community Support: https://stackoverflow.com/search?q=msgque
+
 Slack: https://par-ken.slack.com/messages/C0DJXFGAD
 
 ## Feature Highlights
