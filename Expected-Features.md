@@ -6,7 +6,7 @@ Community Support: https://stackoverflow.com/search?q=msgque
 Slack: https://par-ken.slack.com/messages/C0DJXFGAD
 
 ## Feature Highlights
-
+- [ ] 5 Minutes Install, No Manual Configuration
 - [ ] Multiple database engine supported (using included PHP PEAR DB)
 - [ ] Send SMS to single mobile phone
 - [ ] Send SMS broadcasted to a group of mobile phones, or SMS bulk
